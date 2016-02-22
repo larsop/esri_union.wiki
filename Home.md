@@ -6,6 +6,5 @@
     geo public.geometry(Polygon,4258));
 
 
-[table one](https://github.com/larsop/esri_union/blob/master/src/test/sql/regress/esri_union-pre-data_2.sql)![table1](https://github.com/larsop/esri_union/blob/master/ar250_flate_rute_3_flate.jpeg)
-and
-ar250_flate_rute_3_flate and sk_grl_flate.
+[table one](https://github.com/larsop/esri_union/blob/master/src/test/sql/regress/esri_union-pre-data_2.sql)!
+

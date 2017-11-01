@@ -38,4 +38,6 @@ The grid generated was
 
 ![res_ar250_sk_grl_](https://github.com/larsop/esri_union/blob/master/grid_ar250_sk_grl.jpeg)
 
+# There is also presentation around this code at 
 
+https://2016.foss4g-na.org/sites/default/files/slides/Esri_Union_presentation.pdf
